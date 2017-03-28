@@ -1,1 +1,1 @@
-Welcome to the daemon wiki!
+Basic [algorithms](https://github.com/tracerun/daemon/wiki/Algorithms).
