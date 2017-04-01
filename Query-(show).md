@@ -4,3 +4,5 @@ To list all the targets and their segments.
 To list all the target names.
 ## `-t target`
 To list all the segments of a certain target.
+## `--json`
+Output with JSON format.
