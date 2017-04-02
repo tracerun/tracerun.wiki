@@ -1,5 +1,5 @@
-## `-a`
-To list all the targets and their segments.
+## `--actions`
+To list all the actions.
 ## `--targets`
 To list all the target names.
 ## `-t target`
